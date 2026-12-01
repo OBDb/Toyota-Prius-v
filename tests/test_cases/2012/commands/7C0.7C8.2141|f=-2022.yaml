@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PRIUSV_OIL_CHANGE_ODO: 3218.688
   response: 7C803614114
+- expected_values:
+    PRIUSV_OIL_CHANGE_ODO: 3540.5568
+  response: 7C803614116
