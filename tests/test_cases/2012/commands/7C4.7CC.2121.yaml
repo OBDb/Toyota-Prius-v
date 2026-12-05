@@ -4,5 +4,5 @@ test_cases:
     PRIUSV_CABIN_T: 8.25
   response: 7CC0361213B
 - expected_values:
-    PRIUSV_CABIN_T: 26.5
-  response: 7CC03612184
+    PRIUSV_CABIN_T: 27
+  response: 7CC03612186
