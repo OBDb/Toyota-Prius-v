@@ -3,15 +3,15 @@ test_cases:
 - expected_values:
     PRIUSV_LAT_G: 0
     PRIUSV_LNG_G: 0
-    PRIUSV_STEER_ANGLE: -5.5
-    PRIUSV_YAW_RATE: 0
-  response: 7B80761470000807FC9
+    PRIUSV_STEER_ANGLE: -58.4
+    PRIUSV_YAW_RATE: -4
+  response: 7B807614700007C7DB8
 - expected_values:
     PRIUSV_LAT_G: 0
-    PRIUSV_LNG_G: -0.12
+    PRIUSV_LNG_G: 0.02
     PRIUSV_STEER_ANGLE: 0
     PRIUSV_YAW_RATE: 0
-  response: 7B807614700FA808000
+  response: 7B80761470001808000
 - expected_values:
     PRIUSV_LAT_G: 0
     PRIUSV_LNG_G: -0.02
