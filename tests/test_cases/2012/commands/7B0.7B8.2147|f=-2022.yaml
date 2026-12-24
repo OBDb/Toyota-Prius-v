@@ -31,23 +31,23 @@ test_cases:
     PRIUSV_YAW_RATE: 0
   response: 7B80761470100806A2B
 - expected_values:
+    PRIUSV_LAT_G: 0.02
+    PRIUSV_LNG_G: -0.1
+    PRIUSV_STEER_ANGLE: 578.8
+    PRIUSV_YAW_RATE: 14
+  response: 7B807614701FB8E969C
+- expected_values:
     PRIUSV_LAT_G: 0.2
     PRIUSV_LNG_G: 0.1
     PRIUSV_STEER_ANGLE: 283.8
     PRIUSV_YAW_RATE: 21
   response: 7B80761470A05958B16
 - expected_values:
-    PRIUSV_LAT_G: -0.34
-    PRIUSV_LNG_G: 0
-    PRIUSV_STEER_ANGLE: -280.5
-    PRIUSV_YAW_RATE: -27
-  response: 7B8076147EF0065750B
-- expected_values:
-    PRIUSV_LAT_G: -0.06
-    PRIUSV_LNG_G: -0.14
-    PRIUSV_STEER_ANGLE: 542.3
-    PRIUSV_YAW_RATE: 19
-  response: 7B8076147FDF993952F
+    PRIUSV_LAT_G: -0.18
+    PRIUSV_LNG_G: -0.02
+    PRIUSV_STEER_ANGLE: -429
+    PRIUSV_YAW_RATE: -29
+  response: 7B8076147F7FF636F3E
 - expected_values:
     PRIUSV_LAT_G: -0.02
     PRIUSV_LNG_G: 0
