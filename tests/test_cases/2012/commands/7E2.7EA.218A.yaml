@@ -7,8 +7,8 @@ test_cases:
     PRIUSV_POWER_RESOURCE_IB: -10.26
   response: 7EA04618A7BFE
 - expected_values:
-    PRIUSV_POWER_RESOURCE_IB: 20.53
-  response: 7EA04618A8805
+    PRIUSV_POWER_RESOURCE_IB: 64.03
+  response: 7EA04618A9903
 - expected_values:
     PRIUSV_POWER_RESOURCE_IB: 102.64
   response: 7EA04618AA818
